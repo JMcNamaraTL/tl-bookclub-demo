@@ -1,0 +1,1704 @@
+- generic [active] [ref=e1]:
+  - banner:
+    - navigation [ref=e5]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - generic [ref=e9]:
+            - button "Open Menu Icon" [ref=e10]:
+              - img [ref=e11]
+            - link "CNN logo" [ref=e14] [cursor=pointer]:
+              - /url: https://www.cnn.com
+              - img [ref=e16]
+            - navigation [ref=e19]:
+              - generic [ref=e20]:
+                - link "US" [ref=e22] [cursor=pointer]:
+                  - /url: https://www.cnn.com/us
+                - link "World" [ref=e24] [cursor=pointer]:
+                  - /url: https://www.cnn.com/world
+                - link "Politics" [ref=e26] [cursor=pointer]:
+                  - /url: https://www.cnn.com/politics
+                - link "Business" [ref=e28] [cursor=pointer]:
+                  - /url: https://www.cnn.com/business
+                - link "Health" [ref=e30] [cursor=pointer]:
+                  - /url: https://www.cnn.com/health
+                - link "Entertainment" [ref=e32] [cursor=pointer]:
+                  - /url: https://www.cnn.com/entertainment
+                - link "Underscored" [ref=e34] [cursor=pointer]:
+                  - /url: https://www.cnn.com/cnn-underscored
+                - generic [ref=e36] [cursor=pointer]: More
+          - generic [ref=e37]:
+            - link "Watch" [ref=e38] [cursor=pointer]:
+              - /url: https://www.cnn.com/subscription/all-access
+            - link "Subscribe Button" [ref=e39] [cursor=pointer]: Subscribe
+            - navigation "User Account Nav" [ref=e41]:
+              - link "User Account Log In Button" [ref=e43] [cursor=pointer]: Sign in
+        - separator [ref=e44]
+  - generic [ref=e45]:
+    - main [ref=e48]:
+      - generic [ref=e52]:
+        - list [ref=e59]:
+          - listitem [ref=e60]:
+            - 'link "Live Updates : War with Iran |" [ref=e61] [cursor=pointer]':
+              - /url: /2026/04/22/world/live-news/iran-war-us-trump-blockade-ceasefire
+              - generic [ref=e62]:
+                - generic [ref=e63]:
+                  - generic [ref=e64]: "Live Updates :"
+                  - text: War with Iran
+                - text: "|"
+          - listitem [ref=e65]:
+            - link "RFK Jr. hearing |" [ref=e66] [cursor=pointer]:
+              - /url: /2026/04/22/politics/live-news/rfk-jr-senate-finance-help-hearings
+              - generic [ref=e67]:
+                - generic [ref=e68]: RFK Jr. hearing
+                - text: "|"
+          - listitem [ref=e69]:
+            - 'link "Trending: Trump conspiracy theories |" [ref=e70] [cursor=pointer]':
+              - /url: /2026/04/22/politics/trump-conspiracy-theories-analysis
+              - generic [ref=e71]:
+                - generic [ref=e72]:
+                  - generic [ref=e73]: "Trending:"
+                  - text: Trump conspiracy theories
+                - text: "|"
+          - listitem [ref=e74]:
+            - link "Virginia redistricting vote |" [ref=e75] [cursor=pointer]:
+              - /url: /2026/04/21/politics/virginia-redistricting-referendum-passes
+              - generic [ref=e76]:
+                - generic [ref=e77]: Virginia redistricting vote
+                - text: "|"
+          - listitem [ref=e78]:
+            - link "DHS |" [ref=e79] [cursor=pointer]:
+              - /url: /2026/04/22/us/tsa-dhs-emergency-funds-ceasing
+              - generic [ref=e80]:
+                - generic [ref=e81]: DHS
+                - text: "|"
+          - listitem [ref=e82]:
+            - link "New York Mets |" [ref=e83] [cursor=pointer]:
+              - /url: /2026/04/22/sport/new-york-mets-twelve-game-losing-streak
+              - generic [ref=e84]:
+                - generic [ref=e85]: New York Mets
+                - text: "|"
+          - listitem [ref=e86]:
+            - 'link "CNN Underscored: Mother’s Day gifts" [ref=e87] [cursor=pointer]':
+              - /url: https://www.cnn.com/cnn-underscored/gifts/what-our-moms-actually-want-for-mothers-day-2026
+              - generic [ref=e89]:
+                - generic [ref=e90]: "CNN Underscored:"
+                - text: Mother’s Day gifts
+        - generic [ref=e94]:
+          - generic [ref=e97]:
+            - list [ref=e101]:
+              - listitem [ref=e102]:
+                - link "Health and Human Services Secretary Robert F. Kennedy Jr. testifies before a House Education and Workforce Committee hearing on April 17, 2026. • Live Updates" [ref=e103] [cursor=pointer]:
+                  - /url: /2026/04/22/politics/live-news/rfk-jr-senate-finance-help-hearings
+                  - generic [ref=e105]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Health and Human Services Secretary Robert F. Kennedy Jr. testifies before a House Education and Workforce Committee hearing on April 17, 2026."
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic: •
+                            - text: Live Updates
+                - link "RFK Jr. testifies before Congress" [ref=e106] [cursor=pointer]:
+                  - /url: /2026/04/22/politics/live-news/rfk-jr-senate-finance-help-hearings
+                  - generic [ref=e108]: ": RFK Jr. testifies before Congress"
+              - listitem [ref=e109]:
+                - 'link "Live : Watch the hearing" [ref=e110] [cursor=pointer]':
+                  - /url: https://www.cnn.com/live-video-1
+                  - generic [ref=e112]:
+                    - generic [ref=e113]:
+                      - generic [ref=e115]: Live
+                      - text: ":"
+                    - text: Watch the hearing
+            - list [ref=e119]:
+              - listitem [ref=e120]:
+                - link "Ukraine's President Volodymyr Zelenskiy poses in Kyiv, Ukraine on March 25, 2026." [ref=e121] [cursor=pointer]:
+                  - /url: /2026/04/22/world/zelensky-interview-iran-war-intl
+                  - generic [ref=e123]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Ukraine's President Volodymyr Zelenskiy poses in Kyiv, Ukraine on March 25, 2026."
+                - link "Zelensky tells CNN talks on Ukraine cannot wait until after the war in Iran is over" [ref=e124] [cursor=pointer]:
+                  - /url: /2026/04/22/world/zelensky-interview-iran-war-intl
+                  - generic [ref=e126]: Zelensky tells CNN talks on Ukraine cannot wait until after the war in Iran is over
+            - list [ref=e130]:
+              - listitem [ref=e131]:
+                - link "For Subscribers" [ref=e132] [cursor=pointer]:
+                  - /url: /2026/04/22/us/epstein-files-sex-trafficking-allegations-invs
+                  - generic [ref=e134]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic: For Subscribers
+                - link "Epstein victims say they were trafficked to other men, raising doubts about investigations" [ref=e135] [cursor=pointer]:
+                  - /url: /2026/04/22/us/epstein-files-sex-trafficking-allegations-invs
+                  - generic [ref=e137]: ": Epstein victims say they were trafficked to other men, raising doubts about investigations"
+              - listitem [ref=e138]:
+                - link "Gates Foundation is hiring investigator to probe its Epstein connections" [ref=e139] [cursor=pointer]:
+                  - /url: /2026/04/22/business/gates-foundation-epstein-probe
+                  - generic [ref=e141]: Gates Foundation is hiring investigator to probe its Epstein connections
+          - generic [ref=e144]:
+            - generic [ref=e145]:
+              - link "Iran says it seized two ships in the Strait of Hormuz" [ref=e147] [cursor=pointer]:
+                - /url: /2026/04/22/world/live-news/iran-war-us-trump-blockade-ceasefire
+                - heading "Iran says it seized two ships in the Strait of Hormuz" [level=2] [ref=e148]
+              - list [ref=e151]:
+                - listitem [ref=e152]:
+                  - link "Shipping traffic on the Strait of Hormuz on Wednesday. • Live Updates" [ref=e153] [cursor=pointer]:
+                    - /url: /2026/04/22/world/live-news/iran-war-us-trump-blockade-ceasefire
+                    - generic [ref=e155]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Shipping traffic on the Strait of Hormuz on Wednesday."
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic: •
+                              - text: Live Updates
+                  - link "A third vessel was also targeted by Iran’s navy. The incidents come as Trump is planning to put limits on the ceasefire’s duration." [ref=e156] [cursor=pointer]:
+                    - /url: /2026/04/22/world/live-news/iran-war-us-trump-blockade-ceasefire
+                    - generic [ref=e158]: ": A third vessel was also targeted by Iran’s navy. The incidents come as Trump is planning to put limits on the ceasefire’s duration."
+                - listitem [ref=e159]:
+                  - link "Why President Trump extended his ceasefire with Iran" [ref=e160] [cursor=pointer]:
+                    - /url: /2026/04/21/politics/iran-trump-negotiations-peace-ceasefire
+                    - generic [ref=e162]: Why President Trump extended his ceasefire with Iran
+                - listitem [ref=e163]:
+                  - 'link "Analysis : Why Trump’s latest blink on Iran could be more than a TACO Tuesday" [ref=e164] [cursor=pointer]':
+                    - /url: /2026/04/22/politics/trump-iran-ceasefire-taco-vance-pakistan-talks-analysis
+                    - generic [ref=e166]:
+                      - generic [ref=e167]: "Analysis :"
+                      - text: Why Trump’s latest blink on Iran could be more than a TACO Tuesday
+                - listitem [ref=e168]:
+                  - link "See Trump’s social media post about extending ceasefire 5:10" [ref=e169] [cursor=pointer]:
+                    - /url: /world/video/trump-extends-ceasefire-iran-digvid
+                    - generic [ref=e171]:
+                      - text: See Trump’s social media post about extending ceasefire
+                      - generic [ref=e172]: 5:10
+            - list [ref=e177]:
+              - listitem [ref=e178]:
+                - link "US troops boarding the M/T Tifani on Aril 21, 2026." [ref=e179] [cursor=pointer]:
+                  - /url: /2026/04/22/middleeast/iran-tanker-boarding-indian-ocean-analysis-intl-hnk-ml
+                  - generic [ref=e181]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "US troops boarding the M/T Tifani on Aril 21, 2026."
+                - 'link "Analysis: The US-Iran war is spilling into the Indo-Pacific. That could make it harder to end" [ref=e182] [cursor=pointer]':
+                  - /url: /2026/04/22/middleeast/iran-tanker-boarding-indian-ocean-analysis-intl-hnk-ml
+                  - generic [ref=e184]:
+                    - generic [ref=e185]: "Analysis:"
+                    - text: The US-Iran war is spilling into the Indo-Pacific. That could make it harder to end
+              - listitem [ref=e186]:
+                - link [ref=e187] [cursor=pointer]:
+                  - /url: /2026/04/22/world/video/iran-paradesapparent-ballistic-missile-in-tehran-vrtc
+                - link "Iran parades apparent ballistic missile in Tehran 0:29" [ref=e190] [cursor=pointer]:
+                  - /url: /2026/04/22/world/video/iran-paradesapparent-ballistic-missile-in-tehran-vrtc
+                  - generic [ref=e192]:
+                    - text: Iran parades apparent ballistic missile in Tehran
+                    - generic [ref=e193]: 0:29
+              - listitem [ref=e195]:
+                - link [ref=e196] [cursor=pointer]:
+                  - /url: /2026/04/21/asia/islamabad-pakistan-iran-talks-intl-latam
+                - 'link "Analysis: Islamabad on hold as US and Iran at a historic tipping point" [ref=e199] [cursor=pointer]':
+                  - /url: /2026/04/21/asia/islamabad-pakistan-iran-talks-intl-latam
+                  - generic [ref=e201]:
+                    - generic [ref=e202]: "Analysis:"
+                    - text: Islamabad on hold as US and Iran at a historic tipping point
+          - generic [ref=e205]:
+            - list [ref=e209]:
+              - listitem [ref=e210]:
+                - generic [ref=e223]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img
+                - link "Catch up on today’s headlines" [ref=e225] [cursor=pointer]:
+                  - /url: https://www.cnn.com/watch
+                  - generic [ref=e227]: Catch up on today’s headlines
+            - list [ref=e231]:
+              - listitem [ref=e232]:
+                - link "food dye Horizontal no logo.png Streaming Now" [ref=e233] [cursor=pointer]:
+                  - /url: https://www.cnn.com/videos/title-2573118
+                  - generic [ref=e235]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "food dye Horizontal no logo.png"
+                      - generic:
+                        - generic:
+                          - generic: Streaming Now
+                - link "What food dyes do to our brains" [ref=e236] [cursor=pointer]:
+                  - /url: https://www.cnn.com/videos/title-2573118
+                  - generic [ref=e238]: ": What food dyes do to our brains"
+            - list [ref=e242]:
+              - listitem [ref=e243]:
+                - link "Bangor, Maine, is the lone city on the American Lung Association's cleanest air list." [ref=e244] [cursor=pointer]:
+                  - /url: /2026/04/22/health/clean-air-report-bangor
+                  - generic [ref=e246]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Bangor, Maine, is the lone city on the American Lung Association's cleanest air list."
+                - link "Factors that set Bangor’s air quality apart from much of the US" [ref=e247] [cursor=pointer]:
+                  - /url: /2026/04/22/health/clean-air-report-bangor
+                  - generic [ref=e249]: Factors that set Bangor’s air quality apart from much of the US
+              - listitem [ref=e250]:
+                - link "Woman checks airline schedule at airport." [ref=e251] [cursor=pointer]:
+                  - /url: /travel/departure-taxes-exit-fees-explainer-intl-hnk
+                  - generic [ref=e253]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Woman checks airline schedule at airport."
+                - link "The fee you didn’t know you were paying to leave a country" [ref=e254] [cursor=pointer]:
+                  - /url: /travel/departure-taxes-exit-fees-explainer-intl-hnk
+                  - generic [ref=e256]: The fee you didn’t know you were paying to leave a country
+        - generic [ref=e259]:
+          - heading "Streaming Now" [level=2] [ref=e260]:
+            - link "Streaming Now" [ref=e261] [cursor=pointer]:
+              - /url: https://www.cnn.com/watch
+          - list [ref=e269]:
+            - listitem [ref=e270]:
+              - link "CNN_5T_0377_23295948_01.png" [ref=e271] [cursor=pointer]:
+                - /url: https://www.cnn.com/videos/title-2546911
+                - generic [ref=e273]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "CNN_5T_0377_23295948_01.png"
+              - link "VA voters approve new map, close call at JFK & more" [ref=e274] [cursor=pointer]:
+                - /url: https://www.cnn.com/videos/title-2546911
+                - generic [ref=e276]: VA voters approve new map, close call at JFK & more
+            - listitem [ref=e277]:
+              - link "chernobyl-disaster-101 logo.png" [ref=e278] [cursor=pointer]:
+                - /url: https://cnn.com/videos/title-2555474
+                - generic [ref=e280]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "chernobyl-disaster-101 logo.png"
+              - link "The Chernobyl reactor meltdown marked the world’s worst nuclear disaster" [ref=e281] [cursor=pointer]:
+                - /url: https://cnn.com/videos/title-2555474
+                - generic [ref=e283]: The Chernobyl reactor meltdown marked the world’s worst nuclear disaster
+            - listitem [ref=e284]:
+              - link "LP_The Bunker Boom_Texted_Homepage_Feature_Card_1440x810.png" [ref=e285] [cursor=pointer]:
+                - /url: https://cnn.com/videos/title-2248438
+                - generic [ref=e287]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "LP_The Bunker Boom_Texted_Homepage_Feature_Card_1440x810.png"
+              - link "Explore the subterranean neighborhood that is home to a large community of ‘preppers’" [ref=e288] [cursor=pointer]:
+                - /url: https://cnn.com/videos/title-2248438
+                - generic [ref=e290]: Explore the subterranean neighborhood that is home to a large community of ‘preppers’
+            - listitem [ref=e291]:
+              - link "Live" [ref=e292] [cursor=pointer]:
+                - /url: https://www.cnn.com/watch?source=sub_web_wa
+                - generic [ref=e294]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic: Live
+              - link "Watch CNN" [ref=e295] [cursor=pointer]:
+                - /url: https://www.cnn.com/watch?source=sub_web_wa
+                - generic [ref=e297]: ": Watch CNN"
+        - generic [ref=e301]:
+          - generic [ref=e305]:
+            - heading "More Top Stories" [level=2] [ref=e307]
+            - list [ref=e310]:
+              - listitem [ref=e311]:
+                - link "The US Supreme Court is seen through a camera viewfinder on February 20. For Subscribers" [ref=e312] [cursor=pointer]:
+                  - /url: /2026/04/22/politics/supreme-court-justices-promote-their-own-brands
+                  - generic [ref=e314]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "The US Supreme Court is seen through a camera viewfinder on February 20."
+                      - generic:
+                        - generic:
+                          - generic: For Subscribers
+                - link "Supreme Court justices are asserting their independence" [ref=e315] [cursor=pointer]:
+                  - /url: /2026/04/22/politics/supreme-court-justices-promote-their-own-brands
+                  - generic [ref=e317]: ": Supreme Court justices are asserting their independence"
+              - listitem [ref=e318]:
+                - 'link "Analysis for Subscribers : 5 takeaways from the Virginia redistricting vote" [ref=e319] [cursor=pointer]':
+                  - /url: /2026/04/21/politics/takeaways-virginia-redistricting
+                  - generic [ref=e321]:
+                    - generic [ref=e322]: "Analysis for Subscribers :"
+                    - text: 5 takeaways from the Virginia redistricting vote
+              - listitem [ref=e323]:
+                - link "Landmark study examines what could drive parents to kill their children" [ref=e324] [cursor=pointer]:
+                  - /url: /2026/04/22/us/shreveport-child-murder-filicide-psychology
+                  - generic [ref=e326]: Landmark study examines what could drive parents to kill their children
+              - listitem [ref=e327]:
+                - 'link "Analysis : The conspiracy-theory monster that Trump fed could be coming for him" [ref=e328] [cursor=pointer]':
+                  - /url: /2026/04/22/politics/trump-conspiracy-theories-analysis
+                  - generic [ref=e330]:
+                    - generic [ref=e331]: "Analysis :"
+                    - text: The conspiracy-theory monster that Trump fed could be coming for him
+              - listitem [ref=e332]:
+                - 'link "The Odds: Up in smoke 4:02" [ref=e333] [cursor=pointer]':
+                  - /url: /2026/04/22/politics/video/the-odds-up-in-smoke-cnc-kalpar
+                  - generic [ref=e335]:
+                    - text: "The Odds: Up in smoke"
+                    - generic [ref=e336]: 4:02
+              - listitem [ref=e338]:
+                - link "An intense marine heat wave has California in its crosshairs, with impacts set for land and sea" [ref=e339] [cursor=pointer]:
+                  - /url: /2026/04/22/weather/california-marine-heat-wave-climate
+                  - generic [ref=e341]: An intense marine heat wave has California in its crosshairs, with impacts set for land and sea
+              - listitem [ref=e342]:
+                - link "Tucker Carlson apologizes for helping to elect Trump 1:36" [ref=e343] [cursor=pointer]:
+                  - /url: /2026/04/21/politics/video/tucker-carlson-apology-trump-election-digvid-vrtc
+                  - generic [ref=e345]:
+                    - text: Tucker Carlson apologizes for helping to elect Trump
+                    - generic [ref=e346]: 1:36
+          - generic [ref=e350]:
+            - generic [ref=e351]:
+              - heading "Politics" [level=2] [ref=e353]
+              - list [ref=e356]:
+                - listitem [ref=e357]:
+                  - link "President Donald Trump shakes hands as he departs after making remarks during a NCAA Collegiate National Champions Day event, in the State Dining Room of the White House on Tuesday." [ref=e358] [cursor=pointer]:
+                    - /url: /2026/04/22/politics/midterm-strategy-trump-democrats
+                    - generic [ref=e360]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "President Donald Trump shakes hands as he departs after making remarks during a NCAA Collegiate National Champions Day event, in the State Dining Room of the White House on Tuesday."
+                  - 'link "Trump advisers privately strategize around a new midterm push: Democrats would be worse" [ref=e361] [cursor=pointer]':
+                    - /url: /2026/04/22/politics/midterm-strategy-trump-democrats
+                    - generic [ref=e363]: "Trump advisers privately strategize around a new midterm push: Democrats would be worse"
+            - list [ref=e367]:
+              - listitem [ref=e368]:
+                - link "FBI Director Kash Patel speaks during a press conference at the Department of Justice in Washington, DC on Tuesday." [ref=e369] [cursor=pointer]:
+                  - /url: /2026/04/21/politics/kash-patel-excessive-drinking-public-comments
+                  - generic [ref=e371]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "FBI Director Kash Patel speaks during a press conference at the Department of Justice in Washington, DC on Tuesday."
+                - link "With acting AG at his side, FBI Director Patel publicly addresses Atlantic allegations" [ref=e372] [cursor=pointer]:
+                  - /url: /2026/04/21/politics/kash-patel-excessive-drinking-public-comments
+                  - generic [ref=e374]: With acting AG at his side, FBI Director Patel publicly addresses Atlantic allegations
+              - listitem [ref=e375]:
+                - link "Rep. Nancy Mace, left, and Rep. Cory Mills." [ref=e376] [cursor=pointer]:
+                  - /url: /2026/04/21/politics/nancy-mace-cory-mills-feud
+                  - generic [ref=e378]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Rep. Nancy Mace, left, and Rep. Cory Mills."
+                - link "Feud between Mace and Mills flares as the Republicans trade barbs" [ref=e379] [cursor=pointer]:
+                  - /url: /2026/04/21/politics/nancy-mace-cory-mills-feud
+                  - generic [ref=e381]: Feud between Mace and Mills flares as the Republicans trade barbs
+              - listitem [ref=e382]:
+                - link "President George W. Bush speaks at the White House in April 2006." [ref=e383] [cursor=pointer]:
+                  - /url: /2026/04/21/politics/trump-approval-rating-iran-war
+                  - generic [ref=e385]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "President George W. Bush speaks at the White House in April 2006."
+                - 'link "Analysis: The bottom could be falling out in Trump’s polls" [ref=e386] [cursor=pointer]':
+                  - /url: /2026/04/21/politics/trump-approval-rating-iran-war
+                  - generic [ref=e388]:
+                    - generic [ref=e389]: "Analysis:"
+                    - text: The bottom could be falling out in Trump’s polls
+          - generic [ref=e395]:
+            - heading "CNN Underscored" [level=2] [ref=e399]
+            - list [ref=e402]:
+              - listitem [ref=e403]:
+                - link "best-gardening-tools-cnnu.jpg" [ref=e404] [cursor=pointer]:
+                  - /url: /cnn-underscored/deals/best-amazon-deals-2026-04-22
+                  - generic [ref=e406]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "best-gardening-tools-cnnu.jpg"
+                - 'link "This week’s 10 best Amazon deals: Apple, Crest, Fiskars and more" [ref=e407] [cursor=pointer]':
+                  - /url: /cnn-underscored/deals/best-amazon-deals-2026-04-22
+                  - generic [ref=e409]: "This week’s 10 best Amazon deals: Apple, Crest, Fiskars and more"
+              - listitem [ref=e410]:
+                - link "best-knee-brace-cnnu-1.jpg" [ref=e411] [cursor=pointer]:
+                  - /url: /cnn-underscored/health-fitness/best-knee-brace
+                  - generic [ref=e413]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "best-knee-brace-cnnu-1.jpg"
+                - link "Need knee support? These are the braces physical therapists and orthopedists recommend" [ref=e414] [cursor=pointer]:
+                  - /url: /cnn-underscored/health-fitness/best-knee-brace
+                  - generic [ref=e416]: Need knee support? These are the braces physical therapists and orthopedists recommend
+              - listitem [ref=e417]:
+                - link "Several portable tire inflators in front of a car's wheel." [ref=e418] [cursor=pointer]:
+                  - /url: /cnn-underscored/reviews/best-portable-tire-inflator
+                  - generic [ref=e420]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Several portable tire inflators in front of a car's wheel."
+                - link "I tested 12 portable tire inflators. The 2 best pump air fast at a fair price" [ref=e421] [cursor=pointer]:
+                  - /url: /cnn-underscored/reviews/best-portable-tire-inflator
+                  - generic [ref=e423]: I tested 12 portable tire inflators. The 2 best pump air fast at a fair price
+        - generic [ref=e428]:
+          - generic [ref=e432]:
+            - heading "Check these out" [level=2] [ref=e434]
+            - list [ref=e437]:
+              - listitem [ref=e438]:
+                - link "0326.cover.r.hr.rgb-1-crop.jpg" [ref=e439] [cursor=pointer]:
+                  - /url: /2026/04/22/style/rihanna-wmag-rocki-dior-diaper-lotw
+                  - generic [ref=e441]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "0326.cover.r.hr.rgb-1-crop.jpg"
+                - link "Rihanna’s baby Rocki debuts a high-fashion diaper" [ref=e442] [cursor=pointer]:
+                  - /url: /2026/04/22/style/rihanna-wmag-rocki-dior-diaper-lotw
+                  - generic [ref=e444]: Rihanna’s baby Rocki debuts a high-fashion diaper
+              - listitem [ref=e445]:
+                - link "2020_10_12_Hoda_Pt2-S1-0016-PH-A3.jpg" [ref=e446] [cursor=pointer]:
+                  - /url: /2026/04/22/style/strait-of-hormuz-island-portrait-hoda-afshar
+                  - generic [ref=e448]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "2020_10_12_Hoda_Pt2-S1-0016-PH-A3.jpg"
+                - link "In the Strait of Hormuz, an intriguing portrait of its islanders" [ref=e449] [cursor=pointer]:
+                  - /url: /2026/04/22/style/strait-of-hormuz-island-portrait-hoda-afshar
+                  - generic [ref=e451]: In the Strait of Hormuz, an intriguing portrait of its islanders
+              - listitem [ref=e452]:
+                - link "118841_ChinaSBTITest vrtc.jpg" [ref=e453] [cursor=pointer]:
+                  - /url: /2026/04/22/world/video/china-silly-big-personality-test-sbti-simone-mccarthy-hnk-vrtc-digvid
+                  - generic [ref=e455]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "118841_ChinaSBTITest vrtc.jpg"
+                - link "Parody personality test sweeps Chinese internet 1:05" [ref=e456] [cursor=pointer]:
+                  - /url: /2026/04/22/world/video/china-silly-big-personality-test-sbti-simone-mccarthy-hnk-vrtc-digvid
+                  - generic [ref=e458]:
+                    - text: Parody personality test sweeps Chinese internet
+                    - generic [ref=e459]: 1:05
+              - listitem [ref=e461]:
+                - link "118994_TigerCircus_THUMB.jpg" [ref=e462] [cursor=pointer]:
+                  - /url: /2026/04/21/world/video/tiger-leaps-crowd-russian-circus-vrtc-digvid-ldn
+                  - generic [ref=e464]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "118994_TigerCircus_THUMB.jpg"
+                - link "Tiger leaps into crowd at Russian circus show 0:41" [ref=e465] [cursor=pointer]:
+                  - /url: /2026/04/21/world/video/tiger-leaps-crowd-russian-circus-vrtc-digvid-ldn
+                  - generic [ref=e467]:
+                    - text: Tiger leaps into crowd at Russian circus show
+                    - generic [ref=e468]: 0:41
+              - listitem [ref=e470]:
+                - link "chair.jpg" [ref=e471] [cursor=pointer]:
+                  - /url: /2026/04/21/us/video/electric-wheelchair-bursts-into-flames-digvid-vrtc
+                  - generic [ref=e473]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "chair.jpg"
+                - link "Electric wheelchair bursts into flames 0:38" [ref=e474] [cursor=pointer]:
+                  - /url: /2026/04/21/us/video/electric-wheelchair-bursts-into-flames-digvid-vrtc
+                  - generic [ref=e476]:
+                    - text: Electric wheelchair bursts into flames
+                    - generic [ref=e477]: 0:38
+              - listitem [ref=e479]:
+                - link "A raspberry Danish latte drink, created by Little Joy Coffee in Northfield, Minnesota." [ref=e480] [cursor=pointer]:
+                  - /url: /travel/raspberry-danish-viral-coffee-northfield-minnesota-spc
+                  - generic [ref=e482]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "A raspberry Danish latte drink, created by Little Joy Coffee in Northfield, Minnesota."
+                - link "This Minnesota coffee shop created a smash-hit raspberry Danish latte. Then it invited the world to ‘steal’ the recipe" [ref=e483] [cursor=pointer]:
+                  - /url: /travel/raspberry-danish-viral-coffee-northfield-minnesota-spc
+                  - generic [ref=e485]: This Minnesota coffee shop created a smash-hit raspberry Danish latte. Then it invited the world to ‘steal’ the recipe
+          - generic [ref=e488]:
+            - generic [ref=e489]:
+              - heading "Earth Day" [level=2] [ref=e491]
+              - list [ref=e494]:
+                - listitem [ref=e495]:
+                  - link "bill weir arctic sea ice 042226.jpg 2:10" [ref=e496] [cursor=pointer]:
+                    - /url: /2026/04/22/world/video/earth-day-arctic-sea-ice-drops-to-alarming-new-low-cnc
+                    - generic [ref=e498]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "bill weir arctic sea ice 042226.jpg"
+                        - generic:
+                          - generic:
+                            - generic: 2:10
+                  - link "Bill Weir reports from the Arctic Ocean as sea ice drops to an alarming new low" [ref=e499] [cursor=pointer]:
+                    - /url: /2026/04/22/world/video/earth-day-arctic-sea-ice-drops-to-alarming-new-low-cnc
+                    - generic [ref=e501]: Bill Weir reports from the Arctic Ocean as sea ice drops to an alarming new low
+                - listitem [ref=e502]:
+                  - 'link "Streaming Now: Celebrate Earth Day by visiting extraordinary places and exploring many cultures" [ref=e503] [cursor=pointer]':
+                    - /url: https://www.cnn.com/videos/title-2052985
+                    - generic [ref=e505]:
+                      - generic [ref=e506]: "Streaming Now:"
+                      - text: Celebrate Earth Day by visiting extraordinary places and exploring many cultures
+            - generic [ref=e507]:
+              - heading "Science and Discovery" [level=2] [ref=e509]
+              - list [ref=e512]:
+                - listitem [ref=e513]:
+                  - link "Spanish archaeologists conducted a survey in the waters of the Bay of Algeciras, or Bay of Gibraltar, between May 2020 and March 2023." [ref=e514] [cursor=pointer]:
+                    - /url: /2026/04/22/science/shipwrecks-algeciras-gibraltar-intl-scli
+                    - generic [ref=e516]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Spanish archaeologists conducted a survey in the waters of the Bay of Algeciras, or Bay of Gibraltar, between May 2020 and March 2023."
+                  - link "This small sea area between Europe and Africa is the site of 124 shipwrecks, archaeologists find" [ref=e517] [cursor=pointer]:
+                    - /url: /2026/04/22/science/shipwrecks-algeciras-gibraltar-intl-scli
+                    - generic [ref=e519]: This small sea area between Europe and Africa is the site of 124 shipwrecks, archaeologists find
+                - listitem [ref=e520]:
+                  - link "Old-male,-BF,-was-the-last-male-to-go-between-groups" [ref=e521] [cursor=pointer]:
+                    - /url: /2026/04/20/science/chimpanzee-civil-war-ngogo-uganda
+                    - generic [ref=e523]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Old-male,-BF,-was-the-last-male-to-go-between-groups"
+                  - link "Chimpanzees in Uganda are in a ‘civil war,’ and researchers are unsure how it will end" [ref=e524] [cursor=pointer]:
+                    - /url: /2026/04/20/science/chimpanzee-civil-war-ngogo-uganda
+                    - generic [ref=e526]: Chimpanzees in Uganda are in a ‘civil war,’ and researchers are unsure how it will end
+          - generic [ref=e530]:
+            - heading "For Subscribers" [level=2] [ref=e532]
+            - list [ref=e535]:
+              - listitem [ref=e536]:
+                - link "A worker fuels a United Airlines plane at Salt Lake City International Airport on April 9, in Salt Lake City, Utah." [ref=e537] [cursor=pointer]:
+                  - /url: /2026/04/20/business/jet-fuel-airlines-iran-war
+                  - generic [ref=e539]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "A worker fuels a United Airlines plane at Salt Lake City International Airport on April 9, in Salt Lake City, Utah."
+                - link "Airlines are about to run out of jet fuel because of the Iran war" [ref=e540] [cursor=pointer]:
+                  - /url: /2026/04/20/business/jet-fuel-airlines-iran-war
+                  - generic [ref=e542]: Airlines are about to run out of jet fuel because of the Iran war
+              - listitem [ref=e543]:
+                - link "Photographs, intimate notes, and flowers are among the items left at a memorial for Celeste Rivas Hernandez on September 25, 2025 in Lake Elsinore, California." [ref=e544] [cursor=pointer]:
+                  - /url: /2026/04/21/us/d4vd-murder-charge-timing
+                  - generic [ref=e546]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Photographs, intimate notes, and flowers are among the items left at a memorial for Celeste Rivas Hernandez on September 25, 2025 in Lake Elsinore, California."
+                - link "It’s been 7 months since a teen was found dead in d4vd’s car. Why did charges take so long?" [ref=e547] [cursor=pointer]:
+                  - /url: /2026/04/21/us/d4vd-murder-charge-timing
+                  - generic [ref=e549]: It’s been 7 months since a teen was found dead in d4vd’s car. Why did charges take so long?
+              - listitem [ref=e550]:
+                - link "Lina Khan, then the Chair of the Federal Trade Commission, testifies before the House Appropriations Subcommittee, at the Rayburn House Office Building in Washington, DC, on May 15, 2024." [ref=e551] [cursor=pointer]:
+                  - /url: /2026/04/20/politics/lina-khan-democrats-2028-economy-antitrust
+                  - generic [ref=e553]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Lina Khan, then the Chair of the Federal Trade Commission, testifies before the House Appropriations Subcommittee, at the Rayburn House Office Building in Washington, DC, on May 15, 2024."
+                - link "Democrats believe Lina Khan can swing the pendulum back in their favor" [ref=e554] [cursor=pointer]:
+                  - /url: /2026/04/20/politics/lina-khan-democrats-2028-economy-antitrust
+                  - generic [ref=e556]: ": Democrats believe Lina Khan can swing the pendulum back in their favor"
+              - listitem [ref=e557]:
+                - link "Attorney Lisa Bloom, right, comforts Lonna Drewes during a press conference where Drewes accused US Rep. Eric Swalwell of sexually assaulting her, on April 14, 2026 in Beverly Hills, California. Swalwell announced that he has suspended his bid to become California's next governor and plans to resign from Congress amid sexual assault and misconduct allegations from multiple women." [ref=e558] [cursor=pointer]:
+                  - /url: /2026/04/19/politics/congress-culture-sexual-harassment
+                  - generic [ref=e560]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Attorney Lisa Bloom, right, comforts Lonna Drewes during a press conference where Drewes accused US Rep. Eric Swalwell of sexually assaulting her, on April 14, 2026 in Beverly Hills, California. Swalwell announced that he has suspended his bid to become California's next governor and plans to resign from Congress amid sexual assault and misconduct allegations from multiple women."
+                - 'link "‘Cesspool of inflated male egos’: Congress reckons with a culture of persistent sexual harassment" [ref=e561] [cursor=pointer]':
+                  - /url: /2026/04/19/politics/congress-culture-sexual-harassment
+                  - generic [ref=e563]: ": ‘Cesspool of inflated male egos’: Congress reckons with a culture of persistent sexual harassment"
+        - heading "CNN Underscored" [level=2] [ref=e568]:
+          - link "CNN Underscored" [ref=e569] [cursor=pointer]:
+            - /url: https://www.cnn.com/cnn-underscored
+        - generic [ref=e606] [cursor=pointer]:
+          - paragraph [ref=e607]:
+            - text: TODAY IN MARKETS
+            - img [ref=e608]
+          - generic [ref=e610]:
+            - generic [ref=e611]: DOW
+            - generic [ref=e612]: 49,546.66
+            - generic [ref=e613]: 0.81%
+          - generic [ref=e615]:
+            - generic [ref=e616]: S&P 500
+            - generic [ref=e617]: 7,128.10
+            - generic [ref=e618]: 0.91%
+          - generic [ref=e620]:
+            - generic [ref=e621]: NASDAQ
+            - generic [ref=e622]: 24,583.63
+            - generic [ref=e623]: 1.33%
+        - generic [ref=e628]:
+          - heading "CNN Shorts" [level=2] [ref=e630]
+          - list [ref=e634]:
+            - listitem [ref=e635]:
+              - link "119016_ChinaMocksTrump_vrtc_clean.00_00_05_29.Still002.jpg 0:53" [ref=e636] [cursor=pointer]:
+                - /url: /2026/04/22/world/video/china-ua-iran-war-social-media-vrtc-ldn-digvid
+                - generic [ref=e638]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "119016_ChinaMocksTrump_vrtc_clean.00_00_05_29.Still002.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 0:53
+              - link "Is China ‘winning’ the Iran war?" [ref=e639] [cursor=pointer]:
+                - /url: /2026/04/22/world/video/china-ua-iran-war-social-media-vrtc-ldn-digvid
+                - generic:
+                  - generic: Is China ‘winning’ the Iran war?
+            - listitem [ref=e640]:
+              - link "119017_CLEAN_TehranBallisticMissile_vrtc.00_00_04_22.Still001.jpg 0:29" [ref=e641] [cursor=pointer]:
+                - /url: /2026/04/22/world/video/iran-paradesapparent-ballistic-missile-in-tehran-vrtc
+                - generic [ref=e643]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "119017_CLEAN_TehranBallisticMissile_vrtc.00_00_04_22.Still001.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 0:29
+              - link "Iran parades apparent ballistic missile in Tehran" [ref=e644] [cursor=pointer]:
+                - /url: /2026/04/22/world/video/iran-paradesapparent-ballistic-missile-in-tehran-vrtc
+                - generic:
+                  - generic: Iran parades apparent ballistic missile in Tehran
+            - listitem [ref=e645]:
+              - link "virginia 2.jpg 1:28" [ref=e646] [cursor=pointer]:
+                - /url: /2026/04/22/politics/video/virginia-house-map-democrat-boost-ldn-digvid-vrtc
+                - generic [ref=e648]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "virginia 2.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 1:28
+              - link "New Virginia House map gives Democrats major boost" [ref=e649] [cursor=pointer]:
+                - /url: /2026/04/22/politics/video/virginia-house-map-democrat-boost-ldn-digvid-vrtc
+                - generic:
+                  - generic: New Virginia House map gives Democrats major boost
+            - listitem [ref=e650]:
+              - link "119012_collins ceasefire extension.00_00_03_12.Still002.png 1:09" [ref=e651] [cursor=pointer]:
+                - /url: /2026/04/21/politics/video/iran-ceasefire-extension-white-house-vrtc
+                - generic [ref=e653]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "119012_collins ceasefire extension.00_00_03_12.Still002.png"
+                    - generic:
+                      - generic:
+                        - generic: 1:09
+              - link "Trump extends the ceasefire with Iran" [ref=e654] [cursor=pointer]:
+                - /url: /2026/04/21/politics/video/iran-ceasefire-extension-white-house-vrtc
+                - generic:
+                  - generic: Trump extends the ceasefire with Iran
+            - listitem [ref=e655]:
+              - link "118841_ChinaSBTITest vrtc.jpg 1:05" [ref=e656] [cursor=pointer]:
+                - /url: /2026/04/22/world/video/china-silly-big-personality-test-sbti-simone-mccarthy-hnk-vrtc-digvid
+                - generic [ref=e658]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "118841_ChinaSBTITest vrtc.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 1:05
+              - link "Parody personality test sweeps Chinese internet" [ref=e659] [cursor=pointer]:
+                - /url: /2026/04/22/world/video/china-silly-big-personality-test-sbti-simone-mccarthy-hnk-vrtc-digvid
+                - generic:
+                  - generic: Parody personality test sweeps Chinese internet
+            - listitem [ref=e660]:
+              - link "thumbnail amanpour zelensky intv 1 vrtc.jpg 0:43" [ref=e661] [cursor=pointer]:
+                - /url: /2026/04/22/world/video/zelensky-world-leaders-must-speak-to-putin-peace-amanpour-vrtc
+                - generic [ref=e663]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "thumbnail amanpour zelensky intv 1 vrtc.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 0:43
+              - link "Zelensky tells Amanpour world leaders must speak to Putin" [ref=e664] [cursor=pointer]:
+                - /url: /2026/04/22/world/video/zelensky-world-leaders-must-speak-to-putin-peace-amanpour-vrtc
+                - generic:
+                  - generic: Zelensky tells Amanpour world leaders must speak to Putin
+            - listitem [ref=e665]:
+              - link "Wemby 1.jpg 0:44" [ref=e666] [cursor=pointer]:
+                - /url: /2026/04/22/sport/video/spur-wembanyama-concussion-ldn-digvid-vrtc
+                - generic [ref=e668]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Wemby 1.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 0:44
+              - link "Spurs star Wembanyama exits game 2 with concussion" [ref=e669] [cursor=pointer]:
+                - /url: /2026/04/22/sport/video/spur-wembanyama-concussion-ldn-digvid-vrtc
+                - generic:
+                  - generic: Spurs star Wembanyama exits game 2 with concussion
+            - listitem [ref=e670]:
+              - link "260421_NoNa_Vertical.00_00_16_22.Still001.jpg 1:14" [ref=e671] [cursor=pointer]:
+                - /url: /2026/04/22/world/video/indonesian-girl-group-no-na-yeung-digvid-vrtc
+                - generic [ref=e673]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "260421_NoNa_Vertical.00_00_16_22.Still001.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 1:14
+              - link "The hottest new girl group is from Indonesia" [ref=e674] [cursor=pointer]:
+                - /url: /2026/04/22/world/video/indonesian-girl-group-no-na-yeung-digvid-vrtc
+                - generic:
+                  - generic: The hottest new girl group is from Indonesia
+            - listitem [ref=e675]:
+              - link "119011_SPLCCharges VRTC THUMB CLEAN.png 1:13" [ref=e676] [cursor=pointer]:
+                - /url: /2026/04/21/us/video/doj-charges-southern-poverty-law-center-reid-vrtc-digvid
+                - generic [ref=e678]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "119011_SPLCCharges VRTC THUMB CLEAN.png"
+                    - generic:
+                      - generic:
+                        - generic: 1:13
+              - link "DOJ announces criminal charges against Southern Poverty Law Center" [ref=e679] [cursor=pointer]:
+                - /url: /2026/04/21/us/video/doj-charges-southern-poverty-law-center-reid-vrtc-digvid
+                - generic:
+                  - generic: DOJ announces criminal charges against Southern Poverty Law Center
+            - listitem [ref=e680]:
+              - link "119002_TrumpHistoryWithBible thumb clean.jpg 1:38" [ref=e681] [cursor=pointer]:
+                - /url: /2026/04/21/politics/video/trump-reads-bible-at-delicate-time-digvid-vrtc
+                - generic [ref=e683]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "119002_TrumpHistoryWithBible thumb clean.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 1:38
+              - link "Trump reads Bible at delicate time for his ties with Christians" [ref=e684] [cursor=pointer]:
+                - /url: /2026/04/21/politics/video/trump-reads-bible-at-delicate-time-digvid-vrtc
+                - generic:
+                  - generic: Trump reads Bible at delicate time for his ties with Christians
+            - listitem [ref=e685]:
+              - link "schumer dodge thumb.jpg 0:33" [ref=e686] [cursor=pointer]:
+                - /url: /2026/04/21/politics/video/schumer-dodges-question-when-pressed-on-his-position-on-israel-digvid-vrtc
+                - generic [ref=e688]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "schumer dodge thumb.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 0:33
+              - link "Schumer dodges question when pressed on his position on Israel" [ref=e689] [cursor=pointer]:
+                - /url: /2026/04/21/politics/video/schumer-dodges-question-when-pressed-on-his-position-on-israel-digvid-vrtc
+                - generic:
+                  - generic: Schumer dodges question when pressed on his position on Israel
+            - listitem [ref=e690]:
+              - link "chair.jpg 0:38" [ref=e691] [cursor=pointer]:
+                - /url: /2026/04/21/us/video/electric-wheelchair-bursts-into-flames-digvid-vrtc
+                - generic [ref=e693]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "chair.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 0:38
+              - link "Electric wheelchair bursts into flames" [ref=e694] [cursor=pointer]:
+                - /url: /2026/04/21/us/video/electric-wheelchair-bursts-into-flames-digvid-vrtc
+                - generic:
+                  - generic: Electric wheelchair bursts into flames
+            - listitem [ref=e695]:
+              - link "119003_TrumpCabinetFiresCLean..00_00_00_28.Still001.jpg 2:46" [ref=e696] [cursor=pointer]:
+                - /url: /2026/04/21/politics/video/trump-cabinet-fired
+                - generic [ref=e698]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "119003_TrumpCabinetFiresCLean..00_00_00_28.Still001.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 2:46
+              - link "Trump has fired three Cabinet members. They’re all women" [ref=e699] [cursor=pointer]:
+                - /url: /2026/04/21/politics/video/trump-cabinet-fired
+                - generic:
+                  - generic: Trump has fired three Cabinet members. They’re all women
+            - listitem [ref=e700]:
+              - link "118977 bloody trump thumb vrtc.jpg 1:59" [ref=e701] [cursor=pointer]:
+                - /url: /2026/04/21/politics/video/trump-assassination-attempt-skepticism-vrtc
+                - generic [ref=e703]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "118977 bloody trump thumb vrtc.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 1:59
+              - link "Ex-MAGA stars question Trump assassination attempt" [ref=e704] [cursor=pointer]:
+                - /url: /2026/04/21/politics/video/trump-assassination-attempt-skepticism-vrtc
+                - generic:
+                  - generic: Ex-MAGA stars question Trump assassination attempt
+            - listitem [ref=e705]:
+              - link "118996_TheOnion_Infowars thumb.jpg 1:27" [ref=e706] [cursor=pointer]:
+                - /url: /2026/04/21/business/video/the-onion-to-take-over-infowars-alex-jones-digvid-vrtc
+                - generic [ref=e708]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "118996_TheOnion_Infowars thumb.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 1:27
+              - link "The Onion reaches new deal to take over Infowars" [ref=e709] [cursor=pointer]:
+                - /url: /2026/04/21/business/video/the-onion-to-take-over-infowars-alex-jones-digvid-vrtc
+                - generic:
+                  - generic: The Onion reaches new deal to take over Infowars
+            - listitem [ref=e710]:
+              - link "118995_CarlsonApologizesTrump_THUMB clean0.jpg 1:36" [ref=e711] [cursor=pointer]:
+                - /url: /2026/04/21/politics/video/tucker-carlson-apology-trump-election-digvid-vrtc
+                - generic [ref=e713]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "118995_CarlsonApologizesTrump_THUMB clean0.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 1:36
+              - link "Carlson apologizes for helping to elect Trump" [ref=e714] [cursor=pointer]:
+                - /url: /2026/04/21/politics/video/tucker-carlson-apology-trump-election-digvid-vrtc
+                - generic:
+                  - generic: Carlson apologizes for helping to elect Trump
+            - listitem [ref=e715]:
+              - link "warsh-hearing-thumb-warren-vrtc-cln.jpg 1:25" [ref=e716] [cursor=pointer]:
+                - /url: /2026/04/21/business/video/warsh-hearing-fed-chair-warren-election-vrtc
+                - generic [ref=e718]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "warsh-hearing-thumb-warren-vrtc-cln.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 1:25
+              - link "Warren asks Trump’s Fed chair nominee who won 2020 election" [ref=e719] [cursor=pointer]:
+                - /url: /2026/04/21/business/video/warsh-hearing-fed-chair-warren-election-vrtc
+                - generic:
+                  - generic: Warren asks Trump’s Fed chair nominee who won 2020 election
+            - listitem [ref=e720]:
+              - link "118993_AlcarazSinnerRivalry vrtc finall thumb cln.jpg 1:13" [ref=e721] [cursor=pointer]:
+                - /url: /2026/04/21/world/video/alcaraz-sinner-rivalry-digvid-vrtc
+                - generic [ref=e723]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "118993_AlcarazSinnerRivalry vrtc finall thumb cln.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 1:13
+              - link "Carlos Alcaraz on ‘really beautiful’ rivalry with Jannik Sinner" [ref=e724] [cursor=pointer]:
+                - /url: /2026/04/21/world/video/alcaraz-sinner-rivalry-digvid-vrtc
+                - generic:
+                  - generic: Carlos Alcaraz on ‘really beautiful’ rivalry with Jannik Sinner
+            - listitem [ref=e725]:
+              - link "118992_JapanArmsSales_vrtc_clean.00_00_17_23.Still001.jpg 1:01" [ref=e726] [cursor=pointer]:
+                - /url: /2026/04/21/world/video/japan-arms-weapons-exports-vrtc-ldn-digvid
+                - generic [ref=e728]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "118992_JapanArmsSales_vrtc_clean.00_00_17_23.Still001.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 1:01
+              - link "Japan moves to sell weapons abroad after decades of limits" [ref=e729] [cursor=pointer]:
+                - /url: /2026/04/21/world/video/japan-arms-weapons-exports-vrtc-ldn-digvid
+                - generic:
+                  - generic: Japan moves to sell weapons abroad after decades of limits
+            - listitem [ref=e730]:
+              - link "118994_TigerCircus_THUMB.jpg 0:41" [ref=e731] [cursor=pointer]:
+                - /url: /2026/04/21/world/video/tiger-leaps-crowd-russian-circus-vrtc-digvid-ldn
+                - generic [ref=e733]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "118994_TigerCircus_THUMB.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 0:41
+              - link "Tiger leaps into crowd at Russian circus show" [ref=e734] [cursor=pointer]:
+                - /url: /2026/04/21/world/video/tiger-leaps-crowd-russian-circus-vrtc-digvid-ldn
+                - generic:
+                  - generic: Tiger leaps into crowd at Russian circus show
+            - listitem [ref=e735]:
+              - link "118997_CLEAN_OrenIsraeliFlags_vrtc.00_00_39_18.Still001.jpg 0:47" [ref=e736] [cursor=pointer]:
+                - /url: /2026/04/21/world/video/video-shows-ultra-orthodox-jews-removing-israeli-flags-vrtc
+                - generic [ref=e738]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "118997_CLEAN_OrenIsraeliFlags_vrtc.00_00_39_18.Still001.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 0:47
+              - link "Video shows ultra-Orthodox Jews removing Israeli flags" [ref=e739] [cursor=pointer]:
+                - /url: /2026/04/21/world/video/video-shows-ultra-orthodox-jews-removing-israeli-flags-vrtc
+                - generic:
+                  - generic: Video shows ultra-Orthodox Jews removing Israeli flags
+            - listitem [ref=e740]:
+              - link "megaquake 1.jpg 1:16" [ref=e741] [cursor=pointer]:
+                - /url: /2026/04/21/world/video/japan-megaquake-warning-ldn-digvid-vrtc
+                - generic [ref=e743]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "megaquake 1.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 1:16
+              - link "What is Japan’s rare ‘megaquake’ warning?" [ref=e744] [cursor=pointer]:
+                - /url: /2026/04/21/world/video/japan-megaquake-warning-ldn-digvid-vrtc
+                - generic:
+                  - generic: What is Japan’s rare ‘megaquake’ warning?
+            - listitem [ref=e745]:
+              - link "thumbnail strait of hormuz control 2 vrtc.jpg 1:48" [ref=e746] [cursor=pointer]:
+                - /url: /2026/04/21/world/video/iranian-state-media-show-ships-pass-through-strait-of-hormuz-giokos-vrtc
+                - generic [ref=e748]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "thumbnail strait of hormuz control 2 vrtc.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 1:48
+              - link "Iranian state media claims to show ships passing Strait of Hormuz" [ref=e749] [cursor=pointer]:
+                - /url: /2026/04/21/world/video/iranian-state-media-show-ships-pass-through-strait-of-hormuz-giokos-vrtc
+                - generic:
+                  - generic: Iranian state media claims to show ships passing Strait of Hormuz
+            - listitem [ref=e750]:
+              - link "CLEAN VERTICAL THUMB.jpg 1:37" [ref=e751] [cursor=pointer]:
+                - /url: /2026/04/21/health/video/rural-cancer-doctor-vrtc
+                - generic [ref=e753]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "CLEAN VERTICAL THUMB.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 1:37
+              - link "Traveling Cancer Doctor saves lives" [ref=e754] [cursor=pointer]:
+                - /url: /2026/04/21/health/video/rural-cancer-doctor-vrtc
+                - generic:
+                  - generic: Traveling Cancer Doctor saves lives
+            - listitem [ref=e755]:
+              - link "260417_ATI_SarahWildman1_clean_thumb..png 1:23" [ref=e756] [cursor=pointer]:
+                - /url: /2026/04/21/us/video/sarah-wildman-grief-for-her-daughter-ac-all-there-is-digvid-vrtc
+                - generic [ref=e758]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "260417_ATI_SarahWildman1_clean_thumb..png"
+                    - generic:
+                      - generic:
+                        - generic: 1:23
+              - 'link "Living ‘half a life’: A mom’s grief for her daughter" [ref=e759] [cursor=pointer]':
+                - /url: /2026/04/21/us/video/sarah-wildman-grief-for-her-daughter-ac-all-there-is-digvid-vrtc
+                - generic:
+                  - generic: "Living ‘half a life’: A mom’s grief for her daughter"
+        - iframe [ref=e783]:
+          - list [ref=f3e3]:
+            - listitem [ref=f3e4]:
+              - link "Choosing the right migraine prevention treatment" [ref=f3e6] [cursor=pointer]:
+                - /url: https://healthguides.cnn.com/your-guide-to-preventing-migraines/choosing-the-right-migraine-prevention-treatment?did=t1_rss5
+        - heading "Paid Content" [level=2] [ref=e801]
+        - heading "More from CNN" [level=2] [ref=e804]
+        - heading "Paid Partner Content" [level=2] [ref=e818]
+        - generic [ref=e822]:
+          - heading "CNN Games + Quizzes" [level=2] [ref=e824]
+          - list [ref=e827]:
+            - listitem [ref=e828]:
+              - link "CNN Games card_Sudoku.jpg Sudoku" [ref=e829] [cursor=pointer]:
+                - /url: https://www.cnn.com/games/play/daily-sudoku
+                - generic [ref=e831]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "CNN Games card_Sudoku.jpg"
+                    - generic:
+                      - generic:
+                        - generic: Sudoku
+              - link "A cross-number crossword that will challenge your brain" [ref=e832] [cursor=pointer]:
+                - /url: https://www.cnn.com/games/play/daily-sudoku
+                - generic [ref=e834]: ": A cross-number crossword that will challenge your brain"
+            - listitem [ref=e835]:
+              - link "CNN Games card_Sudoblock.jpg Sudoblock" [ref=e836] [cursor=pointer]:
+                - /url: https://www.cnn.com/games/play/sudoblock?utm_source=games_acq_web_homepage_morezone
+                - generic [ref=e838]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "CNN Games card_Sudoblock.jpg"
+                    - generic:
+                      - generic:
+                        - generic: Sudoblock
+              - link "Sudoku + Blocks = addictive tile-matching puzzle" [ref=e839] [cursor=pointer]:
+                - /url: https://www.cnn.com/games/play/sudoblock?utm_source=games_acq_web_homepage_morezone
+                - generic [ref=e841]: ": Sudoku + Blocks = addictive tile-matching puzzle"
+            - listitem [ref=e842]:
+              - link "CNN Games card_Crossword.jpg Today's crossword" [ref=e843] [cursor=pointer]:
+                - /url: https://www.cnn.com/games/play/daily-crossword?utm_source=games_acq_web_homepage_morezone
+                - generic [ref=e845]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "CNN Games card_Crossword.jpg"
+                    - generic:
+                      - generic:
+                        - generic: Today's crossword
+              - link "No pencil or eraser required" [ref=e846] [cursor=pointer]:
+                - /url: https://www.cnn.com/games/play/daily-crossword?utm_source=games_acq_web_homepage_morezone
+                - generic [ref=e848]: ": No pencil or eraser required"
+            - listitem [ref=e849]:
+              - link "CNN Games card_JumbleCrossword.jpg Jumble Crossword" [ref=e850] [cursor=pointer]:
+                - /url: https://www.cnn.com/games/play/jumble-crossword-daily
+                - generic [ref=e852]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "CNN Games card_JumbleCrossword.jpg"
+                    - generic:
+                      - generic:
+                        - generic: Jumble Crossword
+              - link "Test your smarts with this scrambled word game" [ref=e853] [cursor=pointer]:
+                - /url: https://www.cnn.com/games/play/jumble-crossword-daily
+                - generic [ref=e855]: ": Test your smarts with this scrambled word game"
+        - heading "In case you missed it" [level=2] [ref=e859]
+    - contentinfo [ref=e868]:
+      - generic [ref=e869]:
+        - search [ref=e871]:
+          - textbox "Search" [ref=e872]:
+            - /placeholder: Search CNN...
+          - button "Submit" [ref=e873]
+        - navigation [ref=e875]:
+          - list [ref=e876]:
+            - listitem [ref=e877]:
+              - link "US" [ref=e878] [cursor=pointer]:
+                - /url: https://www.cnn.com/us
+              - list [ref=e879]:
+                - listitem [ref=e880]:
+                  - link "US Crime & Justice" [ref=e881] [cursor=pointer]:
+                    - /url: https://www.cnn.com/us/crime-and-justice
+                    - text: Crime & Justice
+                - listitem [ref=e882]:
+                  - link "US Immigration" [ref=e883] [cursor=pointer]:
+                    - /url: https://www.cnn.com/us/immigration
+                    - text: Immigration
+                - listitem [ref=e884]:
+                  - link "US Education" [ref=e885] [cursor=pointer]:
+                    - /url: https://www.cnn.com/us/education
+                    - text: Education
+                - listitem [ref=e886]:
+                  - link "US Transportation" [ref=e887] [cursor=pointer]:
+                    - /url: https://www.cnn.com/us/transportation
+                    - text: Transportation
+                - listitem [ref=e888]:
+                  - link "US Race & Identity" [ref=e889] [cursor=pointer]:
+                    - /url: https://www.cnn.com/us/race-and-identity
+                    - text: Race & Identity
+            - listitem [ref=e890]:
+              - link "World" [ref=e891] [cursor=pointer]:
+                - /url: https://www.cnn.com/world
+              - list [ref=e892]:
+                - listitem [ref=e893]:
+                  - link "World Africa" [ref=e894] [cursor=pointer]:
+                    - /url: https://www.cnn.com/world/africa
+                    - text: Africa
+                - listitem [ref=e895]:
+                  - link "World Americas" [ref=e896] [cursor=pointer]:
+                    - /url: https://www.cnn.com/world/americas
+                    - text: Americas
+                - listitem [ref=e897]:
+                  - link "World Asia" [ref=e898] [cursor=pointer]:
+                    - /url: https://www.cnn.com/world/asia
+                    - text: Asia
+                - listitem [ref=e899]:
+                  - link "World Australia" [ref=e900] [cursor=pointer]:
+                    - /url: https://www.cnn.com/world/australia
+                    - text: Australia
+                - listitem [ref=e901]:
+                  - link "World China" [ref=e902] [cursor=pointer]:
+                    - /url: https://www.cnn.com/world/china
+                    - text: China
+                - listitem [ref=e903]:
+                  - link "World Europe" [ref=e904] [cursor=pointer]:
+                    - /url: https://www.cnn.com/world/europe
+                    - text: Europe
+                - listitem [ref=e905]:
+                  - link "World India" [ref=e906] [cursor=pointer]:
+                    - /url: https://www.cnn.com/world/india
+                    - text: India
+                - listitem [ref=e907]:
+                  - link "World Middle East" [ref=e908] [cursor=pointer]:
+                    - /url: https://www.cnn.com/world/middle-east
+                    - text: Middle East
+                - listitem [ref=e909]:
+                  - link "World United Kingdom" [ref=e910] [cursor=pointer]:
+                    - /url: https://www.cnn.com/world/united-kingdom
+                    - text: United Kingdom
+            - listitem [ref=e911]:
+              - link "Politics" [ref=e912] [cursor=pointer]:
+                - /url: https://www.cnn.com/politics
+              - list [ref=e913]:
+                - listitem [ref=e914]:
+                  - link "Politics Elections 2026" [ref=e915] [cursor=pointer]:
+                    - /url: https://www.cnn.com/election/2026
+                    - text: Elections 2026
+                - listitem [ref=e916]:
+                  - link "Politics Trump" [ref=e917] [cursor=pointer]:
+                    - /url: https://www.cnn.com/politics/president-donald-trump-47
+                    - text: Trump
+                - listitem [ref=e918]:
+                  - link "Politics Facts First" [ref=e919] [cursor=pointer]:
+                    - /url: https://www.cnn.com/politics/fact-check
+                    - text: Facts First
+                - listitem [ref=e920]:
+                  - link "Politics CNN Polls" [ref=e921] [cursor=pointer]:
+                    - /url: https://www.cnn.com/polling
+                    - text: CNN Polls
+                - listitem [ref=e922]:
+                  - link "Politics Redistricting Tracker" [ref=e923] [cursor=pointer]:
+                    - /url: https://www.cnn.com/politics/state-redistricting-maps-vis/index.html
+                    - text: Redistricting Tracker
+                - listitem [ref=e924]:
+                  - link "Politics Epstein Files" [ref=e925] [cursor=pointer]:
+                    - /url: https://www.cnn.com/politics/epstein-files
+                    - text: Epstein Files
+            - listitem [ref=e926]:
+              - link "Business" [ref=e927] [cursor=pointer]:
+                - /url: https://www.cnn.com/business
+              - list [ref=e928]:
+                - listitem [ref=e929]:
+                  - link "Business Tech" [ref=e930] [cursor=pointer]:
+                    - /url: https://www.cnn.com/business/tech
+                    - text: Tech
+                - listitem [ref=e931]:
+                  - link "Business Media" [ref=e932] [cursor=pointer]:
+                    - /url: https://www.cnn.com/business/media
+                    - text: Media
+                - listitem [ref=e933]:
+                  - link "Business Calculators" [ref=e934] [cursor=pointer]:
+                    - /url: https://www.cnn.com/business/financial-calculators
+                    - text: Calculators
+                - listitem [ref=e935]:
+                  - link "Business Videos" [ref=e936] [cursor=pointer]:
+                    - /url: https://www.cnn.com/business/videos
+                    - text: Videos
+            - listitem [ref=e937]:
+              - link "Markets" [ref=e938] [cursor=pointer]:
+                - /url: https://www.cnn.com/markets
+              - list [ref=e939]:
+                - listitem [ref=e940]:
+                  - link "Markets Pre-markets" [ref=e941] [cursor=pointer]:
+                    - /url: https://www.cnn.com/markets/premarkets
+                    - text: Pre-markets
+                - listitem [ref=e942]:
+                  - link "Markets After-Hours" [ref=e943] [cursor=pointer]:
+                    - /url: https://www.cnn.com/markets/after-hours
+                    - text: After-Hours
+                - listitem [ref=e944]:
+                  - link "Markets Fear & Greed" [ref=e945] [cursor=pointer]:
+                    - /url: https://www.cnn.com/markets/fear-and-greed
+                    - text: Fear & Greed
+                - listitem [ref=e946]:
+                  - link "Markets Investing" [ref=e947] [cursor=pointer]:
+                    - /url: https://www.cnn.com/business/investing
+                    - text: Investing
+                - listitem [ref=e948]:
+                  - link "Markets Markets Now" [ref=e949] [cursor=pointer]:
+                    - /url: https://www.cnn.com/business/markets-now
+                    - text: Markets Now
+                - listitem [ref=e950]:
+                  - link "Markets Nightcap" [ref=e951] [cursor=pointer]:
+                    - /url: https://www.cnn.com/business/markets/nightcap
+                    - text: Nightcap
+            - listitem [ref=e952]:
+              - link "Health" [ref=e953] [cursor=pointer]:
+                - /url: https://www.cnn.com/health
+              - list [ref=e954]:
+                - listitem [ref=e955]:
+                  - link "Health Life, But Better" [ref=e956] [cursor=pointer]:
+                    - /url: https://www.cnn.com/interactive/life-but-better/
+                    - text: Life, But Better
+                - listitem [ref=e957]:
+                  - link "Health Fitness" [ref=e958] [cursor=pointer]:
+                    - /url: https://www.cnn.com/health/life-but-better/fitness
+                    - text: Fitness
+                - listitem [ref=e959]:
+                  - link "Health Food" [ref=e960] [cursor=pointer]:
+                    - /url: https://www.cnn.com/health/life-but-better/food
+                    - text: Food
+                - listitem [ref=e961]:
+                  - link "Health Sleep" [ref=e962] [cursor=pointer]:
+                    - /url: https://www.cnn.com/health/life-but-better/sleep
+                    - text: Sleep
+                - listitem [ref=e963]:
+                  - link "Health Mindfulness" [ref=e964] [cursor=pointer]:
+                    - /url: https://www.cnn.com/health/life-but-better/mindfulness
+                    - text: Mindfulness
+                - listitem [ref=e965]:
+                  - link "Health Relationships" [ref=e966] [cursor=pointer]:
+                    - /url: https://www.cnn.com/health/life-but-better/relationships
+                    - text: Relationships
+            - listitem [ref=e967]:
+              - link "CNN Underscored" [ref=e968] [cursor=pointer]:
+                - /url: https://www.cnn.com/cnn-underscored
+              - list [ref=e969]:
+                - listitem [ref=e970]:
+                  - link "CNN Underscored Electronics" [ref=e971] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/electronics
+                    - text: Electronics
+                - listitem [ref=e972]:
+                  - link "CNN Underscored Fashion" [ref=e973] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/fashion
+                    - text: Fashion
+                - listitem [ref=e974]:
+                  - link "CNN Underscored Beauty" [ref=e975] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/beauty
+                    - text: Beauty
+                - listitem [ref=e976]:
+                  - link "CNN Underscored Health & Fitness" [ref=e977] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/health-fitness
+                    - text: Health & Fitness
+                - listitem [ref=e978]:
+                  - link "CNN Underscored Home" [ref=e979] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/home
+                    - text: Home
+                - listitem [ref=e980]:
+                  - link "CNN Underscored Reviews" [ref=e981] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/reviews
+                    - text: Reviews
+                - listitem [ref=e982]:
+                  - link "CNN Underscored Deals" [ref=e983] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/deals
+                    - text: Deals
+                - listitem [ref=e984]:
+                  - link "CNN Underscored Money" [ref=e985] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/money
+                    - text: Money
+                - listitem [ref=e986]:
+                  - link "CNN Underscored Gifts" [ref=e987] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/gifts
+                    - text: Gifts
+                - listitem [ref=e988]:
+                  - link "CNN Underscored Travel" [ref=e989] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/travel
+                    - text: Travel
+                - listitem [ref=e990]:
+                  - link "CNN Underscored Outdoors" [ref=e991] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/outdoors
+                    - text: Outdoors
+                - listitem [ref=e992]:
+                  - link "CNN Underscored Pets" [ref=e993] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/pets
+                    - text: Pets
+            - listitem [ref=e994]:
+              - link "Entertainment" [ref=e995] [cursor=pointer]:
+                - /url: https://www.cnn.com/entertainment
+              - list [ref=e996]:
+                - listitem [ref=e997]:
+                  - link "Entertainment Movies" [ref=e998] [cursor=pointer]:
+                    - /url: https://www.cnn.com/entertainment/movies
+                    - text: Movies
+                - listitem [ref=e999]:
+                  - link "Entertainment Television" [ref=e1000] [cursor=pointer]:
+                    - /url: https://www.cnn.com/entertainment/tv-shows
+                    - text: Television
+                - listitem [ref=e1001]:
+                  - link "Entertainment Celebrity" [ref=e1002] [cursor=pointer]:
+                    - /url: https://www.cnn.com/entertainment/celebrities
+                    - text: Celebrity
+            - listitem [ref=e1003]:
+              - link "Tech" [ref=e1004] [cursor=pointer]:
+                - /url: https://www.cnn.com/business/tech
+              - list [ref=e1005]:
+                - listitem [ref=e1006]:
+                  - link "Tech Innovate" [ref=e1007] [cursor=pointer]:
+                    - /url: https://www.cnn.com/business/tech/innovate
+                    - text: Innovate
+            - listitem [ref=e1008]:
+              - link "Style" [ref=e1009] [cursor=pointer]:
+                - /url: https://www.cnn.com/style
+              - list [ref=e1010]:
+                - listitem [ref=e1011]:
+                  - link "Style Arts" [ref=e1012] [cursor=pointer]:
+                    - /url: https://www.cnn.com/style/arts
+                    - text: Arts
+                - listitem [ref=e1013]:
+                  - link "Style Design" [ref=e1014] [cursor=pointer]:
+                    - /url: https://www.cnn.com/style/design
+                    - text: Design
+                - listitem [ref=e1015]:
+                  - link "Style Fashion" [ref=e1016] [cursor=pointer]:
+                    - /url: https://www.cnn.com/style/fashion
+                    - text: Fashion
+                - listitem [ref=e1017]:
+                  - link "Style Architecture" [ref=e1018] [cursor=pointer]:
+                    - /url: https://www.cnn.com/style/architecture
+                    - text: Architecture
+                - listitem [ref=e1019]:
+                  - link "Style Luxury" [ref=e1020] [cursor=pointer]:
+                    - /url: https://www.cnn.com/style/luxury
+                    - text: Luxury
+                - listitem [ref=e1021]:
+                  - link "Style Beauty" [ref=e1022] [cursor=pointer]:
+                    - /url: https://www.cnn.com/style/beauty
+                    - text: Beauty
+                - listitem [ref=e1023]:
+                  - link "Style Video" [ref=e1024] [cursor=pointer]:
+                    - /url: https://www.cnn.com/style/videos
+                    - text: Video
+            - listitem [ref=e1025]:
+              - link "Travel" [ref=e1026] [cursor=pointer]:
+                - /url: https://www.cnn.com/travel
+              - list [ref=e1027]:
+                - listitem [ref=e1028]:
+                  - link "Travel Destinations" [ref=e1029] [cursor=pointer]:
+                    - /url: https://www.cnn.com/travel/destinations
+                    - text: Destinations
+                - listitem [ref=e1030]:
+                  - link "Travel Food & Drink" [ref=e1031] [cursor=pointer]:
+                    - /url: https://www.cnn.com/travel/food-and-drink
+                    - text: Food & Drink
+                - listitem [ref=e1032]:
+                  - link "Travel Stay" [ref=e1033] [cursor=pointer]:
+                    - /url: https://www.cnn.com/travel/stay
+                    - text: Stay
+                - listitem [ref=e1034]:
+                  - link "Travel News" [ref=e1035] [cursor=pointer]:
+                    - /url: https://www.cnn.com/travel/news
+                    - text: News
+                - listitem [ref=e1036]:
+                  - link "Travel Videos" [ref=e1037] [cursor=pointer]:
+                    - /url: https://www.cnn.com/travel/videos
+                    - text: Videos
+            - listitem [ref=e1038]:
+              - link "Sports" [ref=e1039] [cursor=pointer]:
+                - /url: https://www.cnn.com/sports
+              - list [ref=e1040]:
+                - listitem [ref=e1041]:
+                  - link "Sports NFL" [ref=e1042] [cursor=pointer]:
+                    - /url: https://www.cnn.com/sport/nfl
+                    - text: NFL
+                - listitem [ref=e1043]:
+                  - link "Sports NBA" [ref=e1044] [cursor=pointer]:
+                    - /url: https://www.cnn.com/sport/nba
+                    - text: NBA
+                - listitem [ref=e1045]:
+                  - link "Sports MLB" [ref=e1046] [cursor=pointer]:
+                    - /url: https://www.cnn.com/sport/mlb
+                    - text: MLB
+                - listitem [ref=e1047]:
+                  - link "Sports WNBA" [ref=e1048] [cursor=pointer]:
+                    - /url: https://www.cnn.com/sport/wnba
+                    - text: WNBA
+                - listitem [ref=e1049]:
+                  - link "Sports Golf" [ref=e1050] [cursor=pointer]:
+                    - /url: https://www.cnn.com/sport/golf
+                    - text: Golf
+                - listitem [ref=e1051]:
+                  - link "Sports Soccer" [ref=e1052] [cursor=pointer]:
+                    - /url: https://www.cnn.com/sport/soccer
+                    - text: Soccer
+                - listitem [ref=e1053]:
+                  - link "Sports Tennis" [ref=e1054] [cursor=pointer]:
+                    - /url: https://www.cnn.com/sport/tennis
+                    - text: Tennis
+                - listitem [ref=e1055]:
+                  - link "Sports Motorsport" [ref=e1056] [cursor=pointer]:
+                    - /url: https://www.cnn.com/sport/motorsport
+                    - text: Motorsport
+                - listitem [ref=e1057]:
+                  - link "Sports College Sports" [ref=e1058] [cursor=pointer]:
+                    - /url: https://www.cnn.com/sport/college-sports
+                    - text: College Sports
+                - listitem [ref=e1059]:
+                  - link "Sports Olympics" [ref=e1060] [cursor=pointer]:
+                    - /url: https://www.cnn.com/sport/milan-cortina-winter-olympics-2026
+                    - text: Olympics
+                - listitem [ref=e1061]:
+                  - link "Sports Bleacher Report" [ref=e1062] [cursor=pointer]:
+                    - /url: https://bleacherreport.com/
+                    - text: Bleacher Report
+            - listitem [ref=e1063]:
+              - link "Science" [ref=e1064] [cursor=pointer]:
+                - /url: https://www.cnn.com/science
+              - list [ref=e1065]:
+                - listitem [ref=e1066]:
+                  - link "Science Space" [ref=e1067] [cursor=pointer]:
+                    - /url: https://www.cnn.com/science/space
+                    - text: Space
+                - listitem [ref=e1068]:
+                  - link "Science Life" [ref=e1069] [cursor=pointer]:
+                    - /url: https://www.cnn.com/science/life
+                    - text: Life
+                - listitem [ref=e1070]:
+                  - link "Science Unearthed" [ref=e1071] [cursor=pointer]:
+                    - /url: https://www.cnn.com/science/unearthed
+                    - text: Unearthed
+            - listitem [ref=e1072]:
+              - link "Climate" [ref=e1073] [cursor=pointer]:
+                - /url: https://www.cnn.com/climate
+              - list [ref=e1074]:
+                - listitem [ref=e1075]:
+                  - link "Climate Solutions" [ref=e1076] [cursor=pointer]:
+                    - /url: https://www.cnn.com/climate/solutions
+                    - text: Solutions
+                - listitem [ref=e1077]:
+                  - link "Climate Weather" [ref=e1078] [cursor=pointer]:
+                    - /url: https://www.cnn.com/weather
+                    - text: Weather
+            - listitem [ref=e1079]:
+              - link "Weather" [ref=e1080] [cursor=pointer]:
+                - /url: https://www.cnn.com/weather
+              - list [ref=e1081]:
+                - listitem [ref=e1082]:
+                  - link "Weather Video" [ref=e1083] [cursor=pointer]:
+                    - /url: https://www.cnn.com/weather/video
+                    - text: Video
+                - listitem [ref=e1084]:
+                  - link "Weather Climate" [ref=e1085] [cursor=pointer]:
+                    - /url: https://www.cnn.com/climate
+                    - text: Climate
+            - listitem [ref=e1086]:
+              - link "Ukraine-Russia War" [ref=e1087] [cursor=pointer]:
+                - /url: https://www.cnn.com/world/europe/ukraine
+              - list
+            - listitem [ref=e1088]:
+              - link "Israel-Hamas War" [ref=e1089] [cursor=pointer]:
+                - /url: https://www.cnn.com/world/middleeast/israel
+              - list
+            - listitem [ref=e1090]:
+              - link "Watch" [ref=e1091] [cursor=pointer]:
+                - /url: https://www.cnn.com/watch
+              - list [ref=e1092]:
+                - listitem [ref=e1093]:
+                  - link "Watch Featured" [ref=e1094] [cursor=pointer]:
+                    - /url: https://www.cnn.com/watch
+                    - text: Featured
+                - listitem [ref=e1095]:
+                  - link "Watch Shows & Films" [ref=e1096] [cursor=pointer]:
+                    - /url: https://www.cnn.com/watch#shows-films
+                    - text: Shows & Films
+                - listitem [ref=e1097]:
+                  - link "Watch Network TV" [ref=e1098] [cursor=pointer]:
+                    - /url: https://www.cnn.com/videos/live
+                    - text: Network TV
+                - listitem [ref=e1099]:
+                  - link "Watch Clips" [ref=e1100] [cursor=pointer]:
+                    - /url: https://www.cnn.com/videos
+                    - text: Clips
+                - listitem [ref=e1101]:
+                  - link "Watch CNN Headlines" [ref=e1102] [cursor=pointer]:
+                    - /url: https://www.cnn.com/videos/fast/cnn-headlines
+                    - text: CNN Headlines
+                - listitem [ref=e1103]:
+                  - link "Watch Shows A-Z" [ref=e1104] [cursor=pointer]:
+                    - /url: https://www.cnn.com/tv/all-shows
+                    - text: Shows A-Z
+                - listitem [ref=e1105]:
+                  - link "Watch CNN 10" [ref=e1106] [cursor=pointer]:
+                    - /url: https://www.cnn10.com
+                    - text: CNN 10
+                - listitem [ref=e1107]:
+                  - link "Watch CNN TV Schedule" [ref=e1108] [cursor=pointer]:
+                    - /url: https://www.cnn.com/tv/schedule/cnn
+                    - text: CNN TV Schedule
+            - listitem [ref=e1109]:
+              - link "Listen" [ref=e1110] [cursor=pointer]:
+                - /url: https://www.cnn.com/audio
+              - list [ref=e1111]:
+                - listitem [ref=e1112]:
+                  - link "Listen All There Is with Anderson Cooper" [ref=e1113] [cursor=pointer]:
+                    - /url: https://www.cnn.com/audio/podcasts/all-there-is-with-anderson-cooper
+                    - text: All There Is with Anderson Cooper
+                - listitem [ref=e1114]:
+                  - link "Listen Chasing Life with Dr. Sanjay Gupta" [ref=e1115] [cursor=pointer]:
+                    - /url: https://www.cnn.com/audio/podcasts/chasing-life
+                    - text: Chasing Life with Dr. Sanjay Gupta
+                - listitem [ref=e1116]:
+                  - link "Listen The Assignment with Audie Cornish" [ref=e1117] [cursor=pointer]:
+                    - /url: https://www.cnn.com/audio/podcasts/the-assignment
+                    - text: The Assignment with Audie Cornish
+                - listitem [ref=e1118]:
+                  - link "Listen Terms of Service with Clare Duffy" [ref=e1119] [cursor=pointer]:
+                    - /url: https://www.cnn.com/audio/podcasts/terms-of-service-with-clare-duffy
+                    - text: Terms of Service with Clare Duffy
+                - listitem [ref=e1120]:
+                  - link "Listen CNN 5 Things" [ref=e1121] [cursor=pointer]:
+                    - /url: https://www.cnn.com/audio/podcasts/5-things
+                    - text: CNN 5 Things
+                - listitem [ref=e1122]:
+                  - link "Listen All CNN Podcasts" [ref=e1123] [cursor=pointer]:
+                    - /url: https://www.cnn.com/audio
+                    - text: All CNN Podcasts
+            - listitem [ref=e1124]:
+              - link "Games" [ref=e1125] [cursor=pointer]:
+                - /url: https://www.cnn.com/games
+              - list [ref=e1126]:
+                - listitem [ref=e1127]:
+                  - link "Games Daily Crossword" [ref=e1128] [cursor=pointer]:
+                    - /url: https://www.cnn.com/games/play/cnn-crossword
+                    - text: Daily Crossword
+                - listitem [ref=e1129]:
+                  - link "Games Jumble Crossword" [ref=e1130] [cursor=pointer]:
+                    - /url: https://www.cnn.com/games/play/jumble-crossword-daily
+                    - text: Jumble Crossword
+                - listitem [ref=e1131]:
+                  - link "Games Photo Shuffle" [ref=e1132] [cursor=pointer]:
+                    - /url: https://www.cnn.com/games/play/photo-shuffle
+                    - text: Photo Shuffle
+                - listitem [ref=e1133]:
+                  - link "Games Sudoblock" [ref=e1134] [cursor=pointer]:
+                    - /url: https://www.cnn.com/games/play/sudoblock
+                    - text: Sudoblock
+                - listitem [ref=e1135]:
+                  - link "Games Sudoku" [ref=e1136] [cursor=pointer]:
+                    - /url: https://www.cnn.com/games/play/daily-sudoku
+                    - text: Sudoku
+                - listitem [ref=e1137]:
+                  - link "Games 5 Things Quiz" [ref=e1138] [cursor=pointer]:
+                    - /url: https://cnn.it/5thingsquiz
+                    - text: 5 Things Quiz
+            - listitem [ref=e1139]:
+              - link "About CNN" [ref=e1140] [cursor=pointer]:
+                - /url: https://www.cnn.com/about
+              - list [ref=e1141]:
+                - listitem [ref=e1142]:
+                  - link "About CNN Subscribe" [ref=e1143] [cursor=pointer]:
+                    - /url: https://www.cnn.com/subscription?source=sub_web_footersubnav-link
+                    - text: Subscribe
+                - listitem [ref=e1144]:
+                  - link "About CNN Photos" [ref=e1145] [cursor=pointer]:
+                    - /url: https://www.cnn.com/world/photos
+                    - text: Photos
+                - listitem [ref=e1146]:
+                  - link "About CNN Investigations" [ref=e1147] [cursor=pointer]:
+                    - /url: https://www.cnn.com/us/cnn-investigates
+                    - text: Investigations
+                - listitem [ref=e1148]:
+                  - link "About CNN CNN Profiles" [ref=e1149] [cursor=pointer]:
+                    - /url: https://www.cnn.com/profiles
+                    - text: CNN Profiles
+                - listitem [ref=e1150]:
+                  - link "About CNN CNN Leadership" [ref=e1151] [cursor=pointer]:
+                    - /url: https://www.cnn.com/profiles/cnn-leadership
+                    - text: CNN Leadership
+                - listitem [ref=e1152]:
+                  - link "About CNN CNN Newsletters" [ref=e1153] [cursor=pointer]:
+                    - /url: https://www.cnn.com/newsletters
+                    - text: CNN Newsletters
+                - listitem [ref=e1154]:
+                  - link "About CNN Work for CNN" [ref=e1155] [cursor=pointer]:
+                    - /url: https://careers.wbd.com/cnnjobs
+                    - text: Work for CNN
+        - separator [ref=e1156]
+        - generic [ref=e1157]:
+          - link "CNN logo" [ref=e1160] [cursor=pointer]:
+            - /url: https://www.cnn.com
+            - img [ref=e1162]
+          - generic [ref=e1168]:
+            - link "Video" [ref=e1169] [cursor=pointer]:
+              - /url: https://www.cnn.com/watch
+              - text: Watch
+            - link "Audio" [ref=e1170] [cursor=pointer]:
+              - /url: https://www.cnn.com/audio
+              - text: Listen
+            - separator [ref=e1171]
+            - link "Subscribe Button" [ref=e1172] [cursor=pointer]: Subscribe
+            - navigation "User Account Nav" [ref=e1174]:
+              - link "User Account Log In Button" [ref=e1176] [cursor=pointer]: Sign in
+            - generic [ref=e1177]:
+              - generic [ref=e1178]:
+                - generic [ref=e1179]: Follow CNN
+                - list [ref=e1180]:
+                  - listitem [ref=e1181]:
+                    - link "Visit us on Facebook" [ref=e1182] [cursor=pointer]:
+                      - /url: https://facebook.com/CNN
+                      - img [ref=e1183]
+                  - listitem [ref=e1185]:
+                    - link "Visit us on X" [ref=e1186] [cursor=pointer]:
+                      - /url: https://twitter.com/CNN
+                      - img [ref=e1187]
+                  - listitem [ref=e1189]:
+                    - link "Visit us on Instagram" [ref=e1190] [cursor=pointer]:
+                      - /url: https://instagram.com/CNN
+                      - img [ref=e1191]
+                  - listitem [ref=e1193]:
+                    - link "TikTok" [ref=e1194] [cursor=pointer]:
+                      - /url: https://www.tiktok.com/@cnn?lang=en
+                      - img "TikTok" [ref=e1195]
+                  - listitem [ref=e1197]:
+                    - link "LinkedIn" [ref=e1198] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/cnn
+                      - img "LinkedIn" [ref=e1199]
+                  - listitem [ref=e1201]:
+                    - link "Visit us on Threads" [ref=e1202] [cursor=pointer]:
+                      - /url: https://www.threads.com/@cnn
+                      - img [ref=e1203]
+              - separator [ref=e1206]
+              - generic [ref=e1207]:
+                - generic [ref=e1208]: Download the CNN app
+                - generic [ref=e1209]:
+                  - link "Download on Apple App Store" [ref=e1210] [cursor=pointer]:
+                    - /url: https://cnn.onelink.me/PVpf/q9j1odhf
+                    - img [ref=e1211]
+                  - link "Get it on Google Play" [ref=e1246] [cursor=pointer]:
+                    - /url: https://cnn.onelink.me/PVpf/43qg6lsp
+                    - img [ref=e1247]
+        - separator [ref=e1262]
+        - navigation [ref=e1263]:
+          - link "Terms of Use" [ref=e1264] [cursor=pointer]:
+            - /url: https://www.cnn.com/terms
+          - link "Privacy Policy" [ref=e1265] [cursor=pointer]:
+            - /url: https://www.cnn.com/privacy
+          - link "Manage Cookies" [ref=e1266] [cursor=pointer]:
+            - /url: "#"
+          - link "Ad Choices" [ref=e1267] [cursor=pointer]:
+            - /url: https://www.cnn.com/ad-choices
+          - link "Accessibility & CC" [ref=e1268] [cursor=pointer]:
+            - /url: https://www.cnn.com/accessibility
+          - link "About" [ref=e1269] [cursor=pointer]:
+            - /url: https://www.cnn.com/about
+          - link "Subscribe" [ref=e1270] [cursor=pointer]:
+            - /url: https://www.cnn.com/subscription?source=sub_web_footerlink-link
+          - link "Newsletters" [ref=e1271] [cursor=pointer]:
+            - /url: https://www.cnn.com/newsletters
+          - link "Transcripts" [ref=e1272] [cursor=pointer]:
+            - /url: https://www.cnn.com/transcripts
+          - link "Help Center" [ref=e1273] [cursor=pointer]:
+            - /url: https://help.cnn.com/
+        - paragraph [ref=e1274]:
+          - text: © 2026 Cable News Network. A Warner Bros. Discovery Company. All Rights Reserved.
+          - text: CNN Sans ™ & © 2016 Cable News Network.
+  - dialog [ref=e1276]:
+    - img [ref=e1277]
+    - heading [level=2] [ref=e1278]: Legal Terms and Privacy
+    - document [ref=e1279]:
+      - text: By clicking "Agree", you have read and agree to the
+      - link [ref=e1280] [cursor=pointer]:
+        - /url: /terms
+        - text: Terms of Use
+      - text: and agree to the collection and use of your information by cookies and similar technologies, as set forth in our
+      - link [ref=e1281] [cursor=pointer]:
+        - /url: /privacy
+        - text: Privacy Policy
+      - text: .
+    - button [ref=e1282] [cursor=pointer]: Agree
+  - generic [ref=e1283]: Loading...

@@ -1,0 +1,55 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - heading "HookHub" [level=1] [ref=e5]
+        - paragraph [ref=e6]: A curated directory of open-source Claude Code hooks
+    - main [ref=e7]:
+      - generic [ref=e8]:
+        - generic [ref=e9]:
+          - generic [ref=e10]:
+            - generic [ref=e11]: Control Flow
+            - generic [ref=e12]: PreToolUse / PostToolUse
+          - generic [ref=e13]:
+            - heading "claude-code-hooks-mastery" [level=2] [ref=e14]
+            - paragraph [ref=e15]: A comprehensive collection of patterns for controlling Claude Code's agentic loop using structured JSON outputs and deterministic hook logic.
+          - generic [ref=e16]:
+            - generic [ref=e17]: "@disler"
+            - link "View on GitHub" [ref=e18] [cursor=pointer]:
+              - /url: https://github.com/disler/claude-code-hooks-mastery
+        - generic [ref=e19]:
+          - generic [ref=e20]:
+            - generic [ref=e21]: Safety
+            - generic [ref=e22]: PreToolUse
+          - generic [ref=e23]:
+            - heading "claudekit file guards" [level=2] [ref=e24]
+            - paragraph [ref=e25]: Prevents Claude from writing to sensitive files and directories. Configurable blocklist with per-project overrides.
+          - generic [ref=e26]:
+            - generic [ref=e27]: "@carlrannaberg"
+            - link "View on GitHub" [ref=e28] [cursor=pointer]:
+              - /url: https://github.com/carlrannaberg/claudekit
+        - generic [ref=e29]:
+          - generic [ref=e30]:
+            - generic [ref=e31]: Observability
+            - generic [ref=e32]: PostToolUse
+          - generic [ref=e33]:
+            - heading "multi-agent observability" [level=2] [ref=e34]
+            - paragraph [ref=e35]: Real-time session tracking and structured logging across Claude Code multi-agent workflows. Captures tool calls, timing, and agent coordination events.
+          - generic [ref=e36]:
+            - generic [ref=e37]: "@disler"
+            - link "View on GitHub" [ref=e38] [cursor=pointer]:
+              - /url: https://github.com/disler/claude-code-hooks-multi-agent-observability
+        - generic [ref=e39]:
+          - generic [ref=e40]:
+            - generic [ref=e41]: Automation
+            - generic [ref=e42]: PreToolUse / PostToolUse / Stop
+          - generic [ref=e43]:
+            - heading "claude-code-hooks collection" [level=2] [ref=e44]
+            - paragraph [ref=e45]: Ready-to-use hooks for safety guardrails, desktop notifications, and pipeline automation. Drop-in scripts covering the most common Claude Code extension points.
+          - generic [ref=e46]:
+            - generic [ref=e47]: "@karanb192"
+            - link "View on GitHub" [ref=e48] [cursor=pointer]:
+              - /url: https://github.com/karanb192/claude-code-hooks
+  - button "Open Next.js Dev Tools" [ref=e54] [cursor=pointer]:
+    - img [ref=e55]
+  - alert [ref=e58]

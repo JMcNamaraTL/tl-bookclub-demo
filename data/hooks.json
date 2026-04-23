@@ -1,0 +1,34 @@
+[
+  {
+    "name": "claude-code-hooks-mastery",
+    "category": "Control Flow",
+    "description": "A comprehensive collection of patterns for controlling Claude Code's agentic loop using structured JSON outputs and deterministic hook logic.",
+    "repoUrl": "https://github.com/disler/claude-code-hooks-mastery",
+    "author": "disler",
+    "event": "PreToolUse / PostToolUse"
+  },
+  {
+    "name": "claudekit file guards",
+    "category": "Safety",
+    "description": "Prevents Claude from writing to sensitive files and directories. Configurable blocklist with per-project overrides.",
+    "repoUrl": "https://github.com/carlrannaberg/claudekit",
+    "author": "carlrannaberg",
+    "event": "PreToolUse"
+  },
+  {
+    "name": "multi-agent observability",
+    "category": "Observability",
+    "description": "Real-time session tracking and structured logging across Claude Code multi-agent workflows. Captures tool calls, timing, and agent coordination events.",
+    "repoUrl": "https://github.com/disler/claude-code-hooks-multi-agent-observability",
+    "author": "disler",
+    "event": "PostToolUse"
+  },
+  {
+    "name": "claude-code-hooks collection",
+    "category": "Automation",
+    "description": "Ready-to-use hooks for safety guardrails, desktop notifications, and pipeline automation. Drop-in scripts covering the most common Claude Code extension points.",
+    "repoUrl": "https://github.com/karanb192/claude-code-hooks",
+    "author": "karanb192",
+    "event": "PreToolUse / PostToolUse / Stop"
+  }
+]
