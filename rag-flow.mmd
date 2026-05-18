@@ -1,0 +1,33 @@
+flowchart TD
+    subgraph INGESTION["Ingestion Pipeline (offline / batch)"]
+        direction LR
+        rawDocs["Raw Documents\n(PDF, HTML, Markdown, etc.)"]
+        chunker["Chunking\n(fixed-size / semantic split)"]
+        embedModel_i["Embedding Model\n(e.g. text-embedding-3-small)"]
+        vectorStore[("Vector Store\n(e.g. Pinecone, pgvector)")]
+
+        rawDocs --> chunker
+        chunker --> embedModel_i
+        embedModel_i -->|"chunk + vector"| vectorStore
+    end
+
+    subgraph QUERY["Query Pipeline (online / real-time)"]
+        direction TD
+        userQuery["User Query"]
+        embedModel_q["Embedding Model\n(same model as ingestion)"]
+        retriever["Similarity Search\n(top-k ANN lookup)"]
+        reranker["Re-ranker\n(optional — e.g. cross-encoder)"]
+        augPrompt["Prompt Augmentation\n(system prompt + context chunks + query)"]
+        llm["LLM\n(e.g. Claude, GPT-4)"]
+        response["Generated Response"]
+
+        userQuery --> embedModel_q
+        embedModel_q -->|"query vector"| retriever
+        retriever -->|"top-k chunks"| reranker
+        reranker -->|"ranked chunks"| augPrompt
+        userQuery -->|"original query"| augPrompt
+        augPrompt -->|"augmented prompt"| llm
+        llm --> response
+    end
+
+    vectorStore -->|"candidate chunks"| retriever

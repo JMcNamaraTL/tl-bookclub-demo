@@ -1,0 +1,2 @@
+- [User Role](user-role.md) — TripleLift engineer, deep OpenRTB/programmatic domain knowledge, use precise ad-tech terminology
+- [OpenRTB Diagram Conventions](openrtb-diagram-conventions.md) — actor order, arrow labels, par blocks, and auction/win-notice structure for programmatic flow diagrams
